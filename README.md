@@ -10,7 +10,8 @@ Iniciado em maio/2026 para conseguir o meu primeiro emprego como desenvolvedor. 
 ```
 Colecoes/
 └── src/
-    └── Tarefas.java
+    ├── Tarefas.java
+    └── Agenda.java
 ```
 
 ---
@@ -20,6 +21,7 @@ Colecoes/
 | Arquivo | Descrição | Conceitos praticados |
 |---|---|---|
 | `Tarefas.java` | Sistema de lista de tarefas com menu interativo | `ArrayList`, `add`, `remove`, `clear`, `isEmpty`, `get`, `size` |
+| `Agenda.java` | Sistema de agenda de contatos com menu interativo | `HashMap`, `put`, `get`, `remove`, `containsKey`, `keySet`, `isEmpty` |
 
 ---
 
@@ -28,7 +30,7 @@ Colecoes/
 | Fase | Conteúdo | Status |
 |---|---|---|
 | Fase 1 | Fundamentos de Java | ✅ Concluído |
-| Fase 2 | POO Avançada e Coleções | 🟡 Em andamento |
+| Fase 2 | POO Avançada e Coleções | ✅ Concluído |
 | Fase 3 | Java Moderno e Banco de Dados | ⏳ Pendente |
 | Fase 4 | Spring Boot e APIs REST | ⏳ Pendente |
 
@@ -51,7 +53,7 @@ git clone https://github.com/israeloscar/Colecoes.git
 
 2. Abra a pasta no IntelliJ IDEA 💡
 
-3. Navegue até o arquivo `Tarefas.java` e rode com `Ctrl + Shift + F10`
+3. Navegue até o arquivo `.java` desejado e rode com `Ctrl + Shift + F10`
 
 Ou pelo terminal:
 ```bash

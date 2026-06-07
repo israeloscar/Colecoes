@@ -35,7 +35,8 @@ public class Tarefas {
         // while(true) mantém o menu rodando até o usuário escolher sair
         while (true) {
             // Exibe as opções do menu principal
-            System.out.println("\n1 - Adicionar tarefas");
+            System.out.println("\n---- Menu ----");
+            System.out.println("1 - Adicionar tarefas");
             System.out.println("2 - Remover tarefas");
             System.out.println("3 - Listar tarefas");
             System.out.println("0 - Sair");
